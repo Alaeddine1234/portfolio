@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alaeddine Jemili — Data Scientist & AI Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">AJ<span class="accent">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#profil" class="nav-link">01 / Profil</a></li>
+        <li><a href="#competences" class="nav-link">02 / Compétences</a></li>
+        <li><a href="#experience" class="nav-link">03 / Expérience</a></li>
+        <li><a href="#formation" class="nav-link">04 / Formation</a></li>
+        <li><a href="#projets" class="nav-link">05 / Projets</a></li>
+        <li><a href="#contact" class="nav-link">06 / Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#profil" class="mobile-link">01 / Profil</a></li>
+      <li><a href="#competences" class="mobile-link">02 / Compétences</a></li>
+      <li><a href="#experience" class="mobile-link">03 / Expérience</a></li>
+      <li><a href="#formation" class="mobile-link">04 / Formation</a></li>
+      <li><a href="#projets" class="mobile-link">05 / Projets</a></li>
+      <li><a href="#contact" class="mobile-link">06 / Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Disponible — Alternance Sept. 2026
+      </div>
+      <h1 class="hero-name">ALAEDDINE<br><span class="accent">JEMILI</span></h1>
+      <div class="hero-title">
+        <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-sub">Machine Learning &bull; Data Engineering &bull; Python &bull; SQL &bull; Cloud</p>
+      <div class="hero-cta">
+        <a href="#projets" class="btn btn-primary">Voir les Projets</a>
+        <a href="#contact" class="btn btn-secondary">Me Contacter</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">4+</span>
+          <span class="stat-label">Projets Data & IA</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">2+</span>
+          <span class="stat-label">Ans d'expérience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-terminal">
+      <div class="terminal-header">
+        <span class="t-dot red"></span>
+        <span class="t-dot yellow"></span>
+        <span class="t-dot green"></span>
+        <span class="t-title">data_pipeline.py</span>
+      </div>
+      <div class="terminal-body">
+        <pre><code><span class="c-kw">import</span> <span class="c-mod">pandas</span> <span class="c-kw">as</span> pd
+<span class="c-kw">from</span> <span class="c-mod">sklearn.pipeline</span> <span class="c-kw">import</span> Pipeline
+<span class="c-kw">from</span> <span class="c-mod">sklearn.ensemble</span> <span class="c-kw">import</span> RandomForestClassifier
+
+<span class="c-comment"># Ingestion des données</span>
+df = pd.read_csv(<span class="c-str">'dataset.csv'</span>)
+X_train, X_test, y_train, y_test = split(df)
+
+<span class="c-comment"># Pipeline ML automatisé</span>
+pipeline = Pipeline([
+  (<span class="c-str">'preprocessor'</span>, preprocessor),
+  (<span class="c-str">'model'</span>, RandomForestClassifier())
+])
+
+pipeline.fit(X_train, y_train)
+score = pipeline.score(X_test, y_test)
+<span class="c-comment"># accuracy: 0.947 ✓</span></code></pre>
+      </div>
+      <div class="terminal-footer">
+        <span class="t-status">● data.log</span>
+        <span class="t-status" id="termClock">SYNC 00:00:00</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 Profil -->
+  <section id="profil" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-title">Profil</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="profile-grid">
+        <div class="profile-card fade-in">
+          <div class="profile-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-inner">AJ</div>
+          </div>
+          <h3>Alaeddine Jemili</h3>
+          <p class="profile-role">Data Scientist / Data Engineer<br>AI Engineer</p>
+          <div class="profile-meta">
+            <span>&#x1F4CD; Castelnau-Le-Lez, France</span>
+            <span>&#x2709;&#xFE0F; jemiliala08@gmail.com</span>
+            <span>&#x1F4F1; +33 7 53 36 98 20</span>
+          </div>
+          <div class="profile-social">
+            <a href="https://github.com/Alaeddine1234" target="_blank" class="social-btn">GitHub</a>
+            <a href="https://www.linkedin.com/in/alaeddine-jemili" target="_blank" class="social-btn">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="profile-text fade-in">
+          <p>Étudiant en <strong>Data Science et Intelligence Artificielle</strong> spécialisé en Machine Learning et Data Engineering. Capable de concevoir des pipelines de données, de développer des modèles prédictifs et d'exploiter des techniques d'analyse avancée.</p>
+          <p>Passionné par la transformation de données brutes en solutions exploitables pour la prise de décision métier. Recherche une <strong class="accent">alternance en Data Science, Data Engineering ou AI Engineering</strong> à partir de septembre 2026.</p>
+          <div class="profile-langs">
+            <div class="lang-badge">
+              <span class="lang-flag">&#x1F1F8;&#x1F1E6;</span>
+              <div>
+                <span class="lang-name">Arabe</span>
+                <span class="lang-level">Natif</span>
+              </div>
+            </div>
+            <div class="lang-badge">
+              <span class="lang-flag">&#x1F1EB;&#x1F1F7;</span>
+              <div>
+                <span class="lang-name">Français</span>
+                <span class="lang-level">Courant</span>
+              </div>
+            </div>
+            <div class="lang-badge">
+              <span class="lang-flag">&#x1F1EC;&#x1F1E7;</span>
+              <div>
+                <span class="lang-name">Anglais</span>
+                <span class="lang-level">Professionnel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 Compétences -->
+  <section id="competences" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Compétences</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category fade-in">
+          <div class="skill-cat-header">
+            <span class="skill-icon">&#x1F916;</span>
+            <h3>Data Science &amp; IA</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-accent">Scikit-learn</span>
+            <span class="tag tag-accent">TensorFlow</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Deep Learning</span>
+            <span class="tag">Feature Engineering</span>
+            <span class="tag">Modèles Prédictifs</span>
+          </div>
+        </div>
+        <div class="skill-category fade-in">
+          <div class="skill-cat-header">
+            <span class="skill-icon">&#x2699;&#xFE0F;</span>
+            <h3>Data Engineering</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-accent">ETL / ELT</span>
+            <span class="tag">Pipelines de données</span>
+            <span class="tag">Docker</span>
+            <span class="tag">APIs REST</span>
+            <span class="tag">Data Processing</span>
+          </div>
+        </div>
+        <div class="skill-category fade-in">
+          <div class="skill-cat-header">
+            <span class="skill-icon">&#x1F4BB;</span>
+            <h3>Langages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-accent">Python</span>
+            <span class="tag tag-accent">SQL</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Bash</span>
+          </div>
+        </div>
+        <div class="skill-category fade-in">
+          <div class="skill-cat-header">
+            <span class="skill-icon">&#x1F4CA;</span>
+            <h3>Analyse &amp; Visualisation</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Matplotlib</span>
+            <span class="tag">Seaborn</span>
+            <span class="tag tag-accent">Power BI</span>
+            <span class="tag">Statistiques</span>
+          </div>
+        </div>
+        <div class="skill-category fade-in">
+          <div class="skill-cat-header">
+            <span class="skill-icon">&#x1F5C4;&#xFE0F;</span>
+            <h3>Bases de données</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-accent">PostgreSQL</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </div>
+        <div class="skill-category fade-in">
+          <div class="skill-cat-header">
+            <span class="skill-icon">&#x2601;&#xFE0F;</span>
+            <h3>Outils &amp; Cloud</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Git / GitHub</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Big Data</span>
+            <span class="tag">Cloud</span>
+            <span class="tag">Agile / Scrum</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Expérience -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Expérience</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Développeur Web Fullstack</h3>
+                <span class="timeline-company">Alternance</span>
+              </div>
+              <span class="timeline-date">2024</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Développement d'une application de gestion de commandes en temps réel avec Node.js et Angular.</li>
+              <li>Conception d'API REST sécurisées et gestion de bases de données MongoDB.</li>
+              <li>Travail en environnement Agile avec intégration continue (Git/GitHub).</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="ttag">Node.js</span>
+              <span class="ttag">Angular</span>
+              <span class="ttag">MongoDB</span>
+              <span class="ttag">REST API</span>
+              <span class="ttag">Git</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Développeur Frontend</h3>
+                <span class="timeline-company">Stage</span>
+              </div>
+              <span class="timeline-date">2023</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Développement d'interfaces web dynamiques avec React et JavaScript.</li>
+              <li>Optimisation des requêtes et structuration des données côté client.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="ttag">React</span>
+              <span class="ttag">JavaScript</span>
+              <span class="ttag">CSS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Formation -->
+  <section id="formation" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Formation</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot timeline-dot-current"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Master Data Science &amp; IA</h3>
+                <span class="timeline-company">Ynov — France</span>
+              </div>
+              <span class="timeline-date">2026 – 2028</span>
+            </div>
+            <p class="timeline-desc">Machine Learning, Big Data, Cloud</p>
+            <span class="timeline-badge">À venir</span>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Master 2 Data Science &amp; Intelligence Artificielle</h3>
+                <span class="timeline-company">ADG Paris — France</span>
+              </div>
+              <span class="timeline-date">2025 – 2026</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Master 1 Systèmes d'Information et Sécurité</h3>
+                <span class="timeline-company">France</span>
+              </div>
+              <span class="timeline-date">2024 – 2025</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Bachelor Concepteur Développeur d'Applications</h3>
+                <span class="timeline-company">Université de Carthage — Tunisie</span>
+              </div>
+              <span class="timeline-date">2021 – 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 Projets -->
+  <section id="projets" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2 class="section-title">Projets</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card fade-in">
+          <div class="project-header">
+            <span class="project-icon">&#x1F504;</span>
+            <a href="https://github.com/Alaeddine1234" target="_blank" class="proj-link">GitHub &#x2192;</a>
+          </div>
+          <h3>Pipeline ETL Data Engineering</h3>
+          <p>Conception d'un pipeline ETL automatisé pour l'ingestion, le nettoyage et la structuration de données. Architecture Docker garantissant reproductibilité et scalabilité des traitements.</p>
+          <div class="project-tags">
+            <span class="ptag">Python</span>
+            <span class="ptag">Pandas</span>
+            <span class="ptag">SQL</span>
+            <span class="ptag">Docker</span>
+            <span class="ptag">PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-header">
+            <span class="project-icon">&#x1F4C8;</span>
+            <a href="https://github.com/Alaeddine1234" target="_blank" class="proj-link">GitHub &#x2192;</a>
+          </div>
+          <h3>Prédiction des Ventes — ML</h3>
+          <p>Développement d'un modèle prédictif basé sur des données historiques de ventes. Feature Engineering, validation croisée et optimisation des performances du modèle.</p>
+          <div class="project-tags">
+            <span class="ptag">Python</span>
+            <span class="ptag">Scikit-learn</span>
+            <span class="ptag">Machine Learning</span>
+            <span class="ptag">Feature Engineering</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-header">
+            <span class="project-icon">&#x1F3AF;</span>
+            <a href="https://github.com/Alaeddine1234" target="_blank" class="proj-link">GitHub &#x2192;</a>
+          </div>
+          <h3>Segmentation Clients — Clustering</h3>
+          <p>Implémentation d'un algorithme de clustering K-Means pour identifier des segments clients. Analyse des comportements pour améliorer la compréhension métier.</p>
+          <div class="project-tags">
+            <span class="ptag">Python</span>
+            <span class="ptag">Scikit-learn</span>
+            <span class="ptag">K-Means</span>
+            <span class="ptag">Clustering</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-header">
+            <span class="project-icon">&#x1F50D;</span>
+            <a href="https://github.com/Alaeddine1234" target="_blank" class="proj-link">GitHub &#x2192;</a>
+          </div>
+          <h3>Analyse Exploratoire — EDA</h3>
+          <p>Nettoyage, exploration et analyse statistique de datasets complexes. Visualisation des tendances et corrélations pour extraire des insights exploitables.</p>
+          <div class="project-tags">
+            <span class="ptag">Python</span>
+            <span class="ptag">Pandas</span>
+            <span class="ptag">Matplotlib</span>
+            <span class="ptag">Seaborn</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 Contact -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">06</span>
+        <h2 class="section-title">Contact</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <h3>Parlons de votre projet</h3>
+          <p>Je suis à la recherche d'une alternance en Data Science, Data Engineering ou AI Engineering à partir de <strong>septembre 2026</strong>. N'hésitez pas à me contacter !</p>
+          <div class="contact-links">
+            <a href="mailto:jemiliala08@gmail.com" class="contact-item">
+              <span class="c-icon">&#x2709;&#xFE0F;</span>
+              <span>jemiliala08@gmail.com</span>
+            </a>
+            <a href="tel:+33753369820" class="contact-item">
+              <span class="c-icon">&#x1F4F1;</span>
+              <span>+33 7 53 36 98 20</span>
+            </a>
+            <a href="https://github.com/Alaeddine1234" target="_blank" class="contact-item">
+              <span class="c-icon">&#x26A1;</span>
+              <span>github.com/Alaeddine1234</span>
+            </a>
+            <a href="https://www.linkedin.com/in/alaeddine-jemili" target="_blank" class="contact-item">
+              <span class="c-icon">&#x1F4BC;</span>
+              <span>LinkedIn — Alaeddine Jemili</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form fade-in" id="contactForm">
+          <div class="form-group">
+            <label for="name">Nom</label>
+            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Sujet</label>
+            <input type="text" id="subject" name="subject" placeholder="Proposition d'alternance...">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Envoyer le Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Alaeddine Jemili &mdash; Data Scientist &amp; AI Engineer</p>
+      <p class="footer-sub">Construit avec passion &bull; Disponible pour alternance &bull; Castelnau-Le-Lez, France</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Retour en haut">&#x2191;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
